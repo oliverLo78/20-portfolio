@@ -58,20 +58,22 @@ function Project( {grpProjects} ) {
                   <br></br>
                   {project.technologies}
                 </p>
-                <a
-                  style={{
-                    zIndex: '4',
-                    fontSize: '20px',
-                    backgroundColor: '#d26ffc',
-                    border: '1px solid black',
-                  }}
-                  href={project.link}
-                  className='btn btn-index'
-                  target='_blank'
-                  rel='noreferrer'
-                >
-                  Live application
-                </a>
+                {project.link && (
+                  <a
+                    style={{
+                      zIndex: '4',
+                      fontSize: '20px',
+                      backgroundColor: '#d26ffc',
+                      border: '1px solid black',
+                    }}
+                    href={project.link}
+                    className='btn btn-index'
+                    target='_blank'
+                    rel='noreferrer'
+                  >
+                    Live application
+                  </a>
+                )}
                 <a
                   style={{
                     zIndex: '4',
